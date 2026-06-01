@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe4e1"/>
+      <stop offset="100%" stop-color="#ff8da9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#b)"/>
+  <path d="M180 420c120-260 540-260 660 0s-20 520-220 720-420 140-540-120 20-460 100-600z" fill="#fff" opacity="0.18"/>
+  <path d="M400 920c70-90 170-150 250-180s180-30 260 20 140 130 150 220-30 180-100 250-160 140-250 150-190-20-250-100-80-190-60-260z" fill="#fff" opacity="0.48"/>
+  <text x="600" y="1460" text-anchor="middle" font-family="sans-serif" font-size="100" font-weight="700" fill="#fff">Birthday Photo 2</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Wish Website",
+  "description": "A beautiful, premium and responsive birthday wishes application featuring a pink theme, an animated gift box, and an image gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
